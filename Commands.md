@@ -1,6 +1,5 @@
 <h1>Commands</h1>
 <h2>Constructor</h2>
-
 <table>
   <tr>
     <th>Property</th>
@@ -13,7 +12,7 @@
     <td>Yes</td>
   </tr>
   <tr>
-    <td>List<CommandRequirement> requirements</td>
+    <td>List &lt; CommandRequirement &gt; requirements</td>
     <td>Conditions for the command like requiring the author of the command to be a certain person.</td>
     <td>No</td>
   </tr>
