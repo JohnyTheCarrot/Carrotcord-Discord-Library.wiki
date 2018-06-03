@@ -38,7 +38,6 @@ bot.RegisterCommand(new Command("ping", new Action<CommandContext>(context => {
 <pre><code>
 	class Program
 	{
-
 		public static void Main(string[] args)
 			=> new Program().MainAsync().GetAwaiter().GetResult();
 			
@@ -51,5 +50,4 @@ bot.RegisterCommand(new Command("ping", new Action<CommandContext>(context => {
 			await Task.Delay(-1);
 		}
 
-	}
-</code></pre>
+	}</code></pre>
