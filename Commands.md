@@ -1,1 +1,36 @@
-s
+<h1>Commands</h1>
+<h2>Constructor</h2>
+
+<table>
+  <tr>
+    <th>Property</th>
+    <th>Description</th>
+    <th>Required</th>
+  </tr>
+  <tr>
+    <td>string name</td>
+    <td>name of the command</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td>List<CommandRequirement> requirements</td>
+    <td>Conditions for the command like requiring the author of the command to be a certain person.</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td>Action<CommandContext> context</td>
+    <td>Action invoked when command is executed.</td>
+    <td>Yes</td>
+  </tr>
+
+
+</table>
+
+<pre>
+<code>
+new Command("name", new Action<CommandContext>(context => {<br>
+//code here
+}));
+</code>
+</pre>
+
