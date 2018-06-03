@@ -50,4 +50,5 @@ bot.RegisterCommand(new Command("ping", new Action<CommandContext>(context => {
 			await Task.Delay(-1);
 		}
 
-	}</code></pre>
+	}
+</code></pre>
