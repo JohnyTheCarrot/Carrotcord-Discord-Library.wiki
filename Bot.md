@@ -28,11 +28,11 @@
 	</tr>
 </table>
 <h4>Example:</h4>
-<code>
+<pre><code>
 bot.RegisterCommand(new Command("ping", new Action<CommandContext>(context => {
     context.message.reply("pong");
 })));
-</code>
+</code></pre>
 
 <h3>Usage</h3>
 <pre><code>
