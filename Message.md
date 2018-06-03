@@ -100,10 +100,6 @@
 		<th>The embed to update/add</th>
 	</tr>
 </table>
-<h3>deleteReaction</h3>
-<p>
-	Removes a reaction from a message
-</p>
 <h3>deleteAllReactions</h3>
 <p>
 	Deletes all reactions from a message
