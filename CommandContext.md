@@ -17,7 +17,7 @@
     <td>User that executed the command.</td>
   </tr>
   <tr>
-    <td>Message</td>
+    <td><a href="https://github.com/JohnyTheCarrot/Carrotcord-Discord-Library/wiki/Message">Message</a></td>
     <td>message</td>
     <td>The message of the command.</td>
   </tr>
