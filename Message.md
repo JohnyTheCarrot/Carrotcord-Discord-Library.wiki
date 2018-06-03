@@ -12,27 +12,27 @@
 		<th>Author of the message</th>
 	</tr>
 	<tr>
-		<th>string</th>
+		<th><a href="https://msdn.microsoft.com/en-us/library/system.string%28v=vs.110%29.aspx">string</a></th>
 		<th>content</th>
 		<th>Content of the message</th>
 	</tr>
 	<tr>
-		<th>string</th>
+		<th><a href="https://msdn.microsoft.com/en-us/library/system.string%28v=vs.110%29.aspx">string</a></th>
 		<th>content</th>
 		<th>Content of the message</th>
 	</tr>
 	<tr>
-		<th>long</th>
+		<th><a href="https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/long">long</a></th>
 		<th>ID</th>
 		<th>ID of the message</th>
 	</tr>
 	<tr>
-		<th>long</th>
+		<th><a href="https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/long">long</a></th>
 		<th>channelID</th>
 		<th>Channel ID of the message</th>
 	</tr>
 	<tr>
-		<th>long</th>
+		<th><a href="https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/long">long</a></th>
 		<th>guildID</th>
 		<th>Guild ID of the message</th>
 	</tr>
@@ -55,7 +55,7 @@
 		<th>Description</th>
 	</tr>
 	<tr>
-		<th>string</th>
+		<th><a href="https://msdn.microsoft.com/en-us/library/system.string%28v=vs.110%29.aspx">string</a></th>
 		<th>message</th>
 		<th>The message to reply</th>
 	</tr>
@@ -71,7 +71,7 @@
 		<th>Description</th>
 	</tr>
 	<tr>
-		<th>string</th>
+		<th><a href="https://msdn.microsoft.com/en-us/library/system.string%28v=vs.110%29.aspx">string</a></th>
 		<th>message</th>
 		<th>The message to reply</th>
 	</tr>
@@ -93,12 +93,12 @@
 		<th>Description</th>
 	</tr>
 	<tr>
-		<th>long</th>
+		<th><a href="https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/long">long</a></th>
 		<th>channelID</th>
 		<th>The Channel ID of the message you want to edit</th>
 	</tr>
 	<tr>
-		<th>long</th>
+		<th><a href="https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/long">long</a></th>
 		<th>ID</th>
 		<th>The ID of the message you want to edit</th>
 	</tr>
@@ -114,12 +114,12 @@
 		<th>Description</th>
 	</tr>
 	<tr>
-		<th>long</th>
+		<th><a href="https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/long">long</a></th>
 		<th>channelID</th>
 		<th>The Channel ID of the message you want to edit</th>
 	</tr>
 	<tr>
-		<th>long</th>
+		<th><a href="https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/long">long</a></th>
 		<th>ID</th>
 		<th>The ID of the message you want to edit</th>
 	</tr>
