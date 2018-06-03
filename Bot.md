@@ -12,6 +12,7 @@
 	</tr>
 </table>
 
+<h3>Usage</h3>
 <pre><code>
 	class Program
 	{
