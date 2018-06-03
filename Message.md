@@ -1,3 +1,4 @@
+<h2>Properties</h2>
 <table>
 	<tr>
 		<th>Type</th>
