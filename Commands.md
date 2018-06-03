@@ -25,12 +25,12 @@
 
 
 </table>
-`d`
 <pre>
 <code>
-new Command("name", new Action<CommandContext>(context => {<br>
+new Command("name", new Action<CommandContext>(context => {
 //code here
 }));
 </code>
 </pre>
+
 
