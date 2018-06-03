@@ -12,9 +12,7 @@
 	</tr>
 </table>
 
-<pre>
-
-<code>
+<pre><code>
 	class Program
 	{
 
@@ -31,6 +29,4 @@
 		}
 
 	}
-</code>
-
-</pre>
+</code></pre>
