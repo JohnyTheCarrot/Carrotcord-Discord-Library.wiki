@@ -25,7 +25,7 @@
 
 
 </table>
-
+`d`
 <pre>
 <code>
 new Command("name", new Action<CommandContext>(context => {<br>
