@@ -1,5 +1,3 @@
-<h1>Message</h1>
-
 <table>
 	<tr>
 		<th>Type</th>
