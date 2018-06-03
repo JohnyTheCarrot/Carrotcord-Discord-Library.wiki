@@ -12,12 +12,12 @@
     <td>Yes</td>
   </tr>
   <tr>
-    <td>List &lt; CommandRequirement &gt; requirements</td>
+    <td>List&lt;CommandRequirement&gt; requirements</td>
     <td>Conditions for the command like requiring the author of the command to be a certain person.</td>
     <td>No</td>
   </tr>
   <tr>
-    <td>Action<CommandContext> context</td>
+    <td>Action&lt;CommandContext&gt; context</td>
     <td>Action invoked when command is executed.</td>
     <td>Yes</td>
   </tr>
