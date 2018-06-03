@@ -1,4 +1,4 @@
-<h2>CommandContext</h2>
+<h1>CommandContext</h1>
 <h4>Properties:</h4>
 <table>
   <tr>
