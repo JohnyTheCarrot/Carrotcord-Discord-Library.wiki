@@ -1,4 +1,3 @@
-<h1>Commands</h1>
 <h2>Constructor</h2>
 <table>
   <tr>
