@@ -17,7 +17,7 @@
     <td>No</td>
   </tr>
   <tr>
-    <td>Action&lt;<a href="https://github.com/JohnyTheCarrot/Carrotcord-Discord-Library/wiki/CommandContext"</a>&gt; context</td>
+    <td>Action&lt;<a href="https://github.com/JohnyTheCarrot/Carrotcord-Discord-Library/wiki/CommandContext">CommandContext</a>&gt; context</td>
     <td>Action invoked when command is executed.</td>
     <td>Yes</td>
   </tr>
